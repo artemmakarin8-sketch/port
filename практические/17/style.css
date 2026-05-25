@@ -1,0 +1,28 @@
+body{
+    color:#fff;
+    font:600 24px;
+}
+.box{
+    background: #ccca54;
+    border-radius: 6px;
+    border: 1px solid black;
+    height: 95px;
+    width: 95px;
+    line-height: 95px;
+    text-align: center;
+}
+.box3{
+    background: #9e16a3;
+    border-radius: 6px;
+    border: 1px solid black;
+    height: 95px;
+    width: 95px;
+    line-height: 95px;
+    text-align: center;
+}
+.main{
+    display:flex;
+    flex-wrap: wrap-reverse;
+    flex-flow: nowrap;
+    justify-content: center;
+}

@@ -1,0 +1,32 @@
+hr{
+    width: medium;
+    border-style: dotted;
+    background-color: green;
+}
+h{
+color: green;
+font-size: 40px;
+}
+h1{
+    color: green;
+    font-size: 20px;
+}
+div{
+    column-count: 3;
+    column-rule: 2px solid black;
+    column-width: auto;
+    column-rule-style: black;
+    column-gap: 40px;
+
+}
+h2{
+    color: green;
+    font-size: 20px;
+}
+.box{
+    column-count: 2;
+    column-rule: 2px solid black;
+    column-width: auto;
+    column-rule-style: black;
+    column-gap: 40px;
+}

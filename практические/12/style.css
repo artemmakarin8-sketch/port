@@ -1,0 +1,36 @@
+h1{
+    font-family: Sans-serif;
+    text-align:center;
+    color: rgb(35, 35, 66);
+    border: dotted;
+    border-color: rgb(160, 30, 165);
+    padding: 50px;
+    margin: 30px;
+}
+h2{
+    font-family:Tahoma;
+    color:rgb(62, 177, 133);
+    font-size: 15pt;
+    line-height:20pt;
+    text-indent:20pt;
+    border: double;
+    border-color: blue rgb(0, 0, 0);
+    border-width:5px;
+    padding: 20px;
+    margin: 25px;
+    background-color:rgb(255, 255, 255);
+}
+h3{
+    font-family:Tahoma;
+    color: rgb(0, 0, 0);
+    font-size: 15pt;
+    line-height:20pt;
+    text-indent:20pt;
+    text-align:justify;
+    border: ridge;
+    border-color: lightcoral;
+    border-width:25px;
+    padding: 20px;
+    margin: 25px;
+background-image: url(https://gas-kvas.com/uploads/posts/2023-03/1678092179_gas-kvas-com-p-fon-krasivii-odnotonnii-s-risunkom-25.jpg);
+}

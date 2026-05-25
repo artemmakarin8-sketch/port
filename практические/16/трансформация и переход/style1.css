@@ -1,0 +1,57 @@
+body{
+    color: #fff;
+    font: 600 24px;
+}
+.box1{
+    width: 100px;
+    height: 100px;
+    background: green;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.box1:hover{
+    transform:translate(50px,30px)
+}
+.box2{
+    width: 100px;
+    height: 100px;
+    background: gray;
+    margin-bottom: 20px;
+}
+.box2:hover{
+    transform:rotate(45deg)
+}
+.box3{
+    width: 100px;
+    height: 100px;
+    background: red;
+    margin-bottom: 20px;
+    text-align: center;
+    transition: width 1.5s, height 1.5s;
+}
+.box3:hover{
+width: 250px;
+height: 200px;
+}
+.box4{
+    width: 100px;
+    height: 100px;
+    background: yellow;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.box4:hover{
+    transform: scale(2);
+    transition-duration: 1s;
+}
+.box5{
+    width: 100px;
+    height: 100px;
+    background: purple;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.box5:hover{
+transform: translate(500px);
+transition-duration: 1.5s;
+}
